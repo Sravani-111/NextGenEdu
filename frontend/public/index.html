@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<!-- Declares the document type as HTML5 -->
+
+<html lang="en">
+<!-- Root element of the HTML document
+     lang="en" specifies the language as English -->
+
+  <head>
+    <!-- Contains metadata and resources (not visible on the page) -->
+
+    <meta charset="utf-8" />
+    <!-- Sets character encoding to UTF-8
+         Ensures proper display of text and symbols -->
+
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <!-- Sets the favicon (icon shown in browser tab)
+         %PUBLIC_URL% is used by React to refer to public folder -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Makes the website responsive on all devices
+         Ensures proper scaling on mobile screens -->
+
+    <meta name="theme-color" content="#000000" />
+    <!-- Sets the theme color for mobile browsers -->
+
+    <title>User CRUD App</title>
+    <!-- Title of the webpage shown in the browser tab -->
+
+
+    <!-- ==================== CSS START ==================== -->
+    <style>
+      /* Universal selector
+         Removes default margin & padding
+         box-sizing ensures padding doesn't affect width
+         font-family sets default font */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Styles for the entire page */
+      body {
+        /* Gradient background */
+        background: linear-gradient(135deg, #667eea, #764ba2);
+
+        /* Makes body at least full screen height */
+        min-height: 100vh;
+
+        /* Flexbox used to center content */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        /* Space around content */
+        padding: 50px;
+      }
+
+      /* Root div where React renders the app */
+      #root {
+        /* Makes layout responsive */
+        width: 100%;
+        max-width: 900px;
+
+        /* White background for app container */
+        background: #ffffff;
+
+        /* Inner spacing */
+        padding: 25px;
+
+        /* Rounded corners */
+        border-radius: 12px;
+
+        /* Shadow for card-like appearance */
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Main heading style */
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      /* Button styling */
+      button {
+        background-color: #667eea;
+        color: white;
+        border: none;
+        padding: 8px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      /* Button hover effect */
+      button:hover {
+        background-color: #5a67d8;
+      }
+
+      /* Input field styling */
+      input {
+        padding: 8px;
+        margin: 5px 0;
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+    </style>
+    <!-- ==================== CSS END ==================== -->
+
+  </head>
+
+  <body>
+    <!-- Message shown if JavaScript is disabled in the browser -->
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <!-- Root div
+         React injects the entire application here -->
+    <div id="root"></div>
+  </body>
+</html>
